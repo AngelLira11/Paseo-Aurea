@@ -1,0 +1,26 @@
+.franja { border-bottom:12px solid #f2ae4e; }
+.admin { max-width:1100px; margin:auto; padding:2.7rem 1rem; }
+.titular { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; padding:1.3rem; border-radius:20px; color:#fff; background:linear-gradient(100deg,var(--oscuro),var(--vino) 60%,#d97540); }
+.titular button, .titular a, .admin .fila button, dialog button { display:inline-block; background:#fff; color:var(--oscuro); border:1px solid #ddd0c8; border-radius:10px; padding:.7rem 1.1rem; font-weight:600; }
+.pestanas { display:flex; gap:1.5rem; border-bottom:2px solid #e6dad3; margin:1.5rem 0 1.2rem; }
+.pestanas button { background:none; border:0; border-bottom:3px solid transparent; padding:.8rem .3rem; font-weight:600; }
+.pestanas .activa { color:var(--naranja); border-color:var(--naranja); }
+.filtros { display:flex; gap:.5rem; flex-wrap:wrap; margin-bottom:.6rem; }
+.filtros[hidden] { display:none; }
+.filtros input { flex:1; min-width:220px; margin:0; }
+.filtros button { background:#fff; border:1px solid #ddd0c8; border-radius:10px; padding:0 1.1rem; min-height:44px; font-weight:600; }
+.filtros .activa { background:var(--vino); color:#fff; }
+.fila { display:grid; grid-template-columns:70px 1fr 160px 150px auto; align-items:center; gap:.6rem; padding:.5rem 1rem; border-bottom:1px solid #eaded6; }
+.fila > b { font:700 1.3rem "Playfair Display",serif; }
+.fila.bloqueada { background:#fbded6; }
+.estado { display:flex; align-items:center; gap:.6rem; font-weight:600; }
+.fila .estado button { width:42px; height:24px; padding:0; border:0; border-radius:99px; background:#a32c17; position:relative; }
+.estado button::after { content:""; position:absolute; top:3px; left:3px; width:18px; height:18px; border-radius:50%; background:#fff; }
+.fila .estado button[aria-checked="true"] { background:#2f7d4f; }
+.estado button[aria-checked="true"]::after { left:21px; }
+dialog { margin:auto; border:0; border-radius:16px; padding:1.5rem; width:min(360px,92vw); }
+dialog h3 { margin-bottom:1rem; }
+dialog .boton { background:linear-gradient(110deg,var(--naranja),var(--rojo)); color:#fff; }
+@media (max-width:700px) { .fila { grid-template-columns:50px 1fr auto; } }
+.titular h1 { margin:0; font-size:2.4rem; }
+#alta label input { margin-bottom:.8rem; } #errorAlta { color:var(--rojo); margin-bottom:.6rem; } .admin p { margin-bottom:.8rem; }
